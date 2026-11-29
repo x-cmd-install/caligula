@@ -37,7 +37,7 @@ Total: **8,808** lines of code across **109** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,473 · **Forks**: 42 · **Open issues**: 118 · **Contributors**: 9
+- **Stars**: 2,474 · **Forks**: 42 · **Open issues**: 118 · **Contributors**: 9
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **8,808** lines of code across **109** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 2 | 0 | 2 | 0 |
-| last60d | 2026-09-29 | 0 | 0 | 3 | 1 | 2 | 0 |
-| 90d | 2026-08-30 | 0 | 1 | 4 | 1 | 3 | 9 |
-| last180d | 2026-06-01 | 0 | 1 | 4 | 1 | 6 | 12 |
-| 360d | 2025-12-03 | 3 | 36 | 5 | 7 | 24 | 204 |
-| last720d | 2024-12-08 | 5 | 54 | 5 | 20 | 33 | 275 |
+| 30d | 2026-10-30 | 0 | 0 | 2 | 0 | 2 | 0 |
+| last60d | 2026-09-30 | 0 | 0 | 3 | 1 | 2 | 0 |
+| 90d | 2026-08-31 | 0 | 1 | 4 | 1 | 3 | 9 |
+| last180d | 2026-06-02 | 0 | 1 | 4 | 1 | 6 | 12 |
+| 360d | 2025-12-04 | 3 | 36 | 5 | 7 | 24 | 204 |
+| last720d | 2024-12-09 | 5 | 54 | 5 | 19 | 33 | 272 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for caligula lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:50:11Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T09:11:53Z._
