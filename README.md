@@ -41,18 +41,18 @@ Total: **8,808** lines of code across **109** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 16 · **Merged PRs**: 152 · **Open PRs**: 6 · **Closed issues**: 65 · **Open issues**: 55 · **Commits**: 613
+- **Releases**: 16 · **Merged PRs**: 152 · **Open PRs**: 8 · **Closed issues**: 65 · **Open issues**: 55 · **Commits**: 613
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 1 | 1 | 1 | 0 |
-| last60d | 2026-10-16 | 0 | 0 | 3 | 2 | 3 | 0 |
-| 90d | 2026-09-16 | 0 | 0 | 4 | 2 | 3 | 0 |
-| last180d | 2026-06-18 | 0 | 1 | 5 | 2 | 6 | 12 |
-| 360d | 2025-12-20 | 3 | 36 | 6 | 8 | 24 | 200 |
-| last720d | 2024-12-25 | 5 | 53 | 6 | 18 | 34 | 272 |
+| 30d | 2026-11-16 | 0 | 0 | 3 | 1 | 1 | 0 |
+| last60d | 2026-10-17 | 0 | 0 | 5 | 2 | 3 | 0 |
+| 90d | 2026-09-17 | 0 | 0 | 6 | 2 | 3 | 0 |
+| last180d | 2026-06-19 | 0 | 1 | 7 | 2 | 6 | 12 |
+| 360d | 2025-12-21 | 3 | 36 | 8 | 8 | 24 | 200 |
+| last720d | 2024-12-26 | 5 | 53 | 8 | 18 | 34 | 272 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for caligula lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:29:43Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:57:23Z._
