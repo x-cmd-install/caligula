@@ -32,27 +32,27 @@ Total: **8,808** lines of code across **109** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.5.0` (2026-05-21)
-- **Last commit**: 2026-09-16
+- **Last commit**: 2026-12-17
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 2,492 · **Forks**: 44 · **Open issues**: 120 · **Contributors**: 9
+- **Stars**: 2,495 · **Forks**: 44 · **Open issues**: 120 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 16 · **Merged PRs**: 152 · **Open PRs**: 8 · **Closed issues**: 65 · **Open issues**: 55 · **Commits**: 613
+- **Releases**: 16 · **Merged PRs**: 153 · **Open PRs**: 6 · **Closed issues**: 65 · **Open issues**: 55 · **Commits**: 616
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 3 | 1 | 1 | 0 |
-| last60d | 2026-10-17 | 0 | 0 | 5 | 2 | 3 | 0 |
-| 90d | 2026-09-17 | 0 | 0 | 6 | 2 | 3 | 0 |
-| last180d | 2026-06-19 | 0 | 1 | 7 | 2 | 6 | 12 |
-| 360d | 2025-12-21 | 3 | 36 | 8 | 8 | 24 | 200 |
-| last720d | 2024-12-26 | 5 | 53 | 8 | 18 | 34 | 272 |
+| 30d | 2026-11-18 | 0 | 0 | 3 | 1 | 1 | 0 |
+| last60d | 2026-10-19 | 0 | 1 | 4 | 1 | 3 | 2 |
+| 90d | 2026-09-19 | 0 | 1 | 5 | 2 | 3 | 2 |
+| last180d | 2026-06-21 | 0 | 2 | 5 | 2 | 6 | 14 |
+| 360d | 2025-12-23 | 3 | 36 | 6 | 8 | 24 | 202 |
+| last720d | 2024-12-28 | 5 | 54 | 6 | 18 | 34 | 275 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for caligula lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:57:23Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:08:11Z._
